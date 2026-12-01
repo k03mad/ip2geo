@@ -41,7 +41,7 @@
     "@types/debug": "4.1.13",
     "@types/node": "26.6.6",
     "husky": "9.1.7",
-    "oxfmt": "0.75.0",
+    "oxfmt": "0.80.0",
     "oxlint": "1.90.0",
     "typescript": "7.0.2"
   },
