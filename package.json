@@ -1,6 +1,6 @@
 {
   "name": "@k03mad/ip2geo",
-  "version": "21.6.0",
+  "version": "21.7.0",
   "description": "GeoIP library",
   "license": "MIT",
   "maintainers": [
@@ -37,12 +37,12 @@
   },
   "devDependencies": {
     "@k03mad/oxlint-config": "0.15.0",
-    "@tsconfig/strictest": "2.0.8",
+    "@tsconfig/strictest": "2.0.9",
     "@types/debug": "4.1.13",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "husky": "9.1.7",
-    "oxfmt": "0.75.0",
-    "oxlint": "1.90.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "typescript": "7.0.2"
   },
   "engines": {
