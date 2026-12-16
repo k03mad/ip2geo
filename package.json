@@ -17,15 +17,13 @@
     "api.d.ts",
     "api.js",
     "app",
-    "cli.js",
-    "LICENSE",
-    "README.md"
+    "cli.js"
   ],
   "type": "module",
   "main": "api.js",
   "types": "api.d.ts",
   "scripts": {
-    "lint": "oxlint && oxfmt -c node_modules/@k03mad/oxlint-config/.oxfmtrc.json --check && tsc --noEmit",
+    "lint": "oxlint && oxfmt -c node_modules/@k03mad/oxlint-config/.oxfmtrc.json --check && tsc",
     "test": "rm -rfv ./.geoip && node --test tests/*.ts",
     "prepare": "husky || true"
   },
