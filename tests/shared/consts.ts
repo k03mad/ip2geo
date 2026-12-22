@@ -11,7 +11,7 @@ export const REQUEST_IPV4: ReqOutput = {
   regionCode: 'CA',
   city: 'San Jose',
   connectionAsn: 15_169,
-  connectionOrg: 'Google LLC',
+  connectionOrg: 'Level 3',
   connectionIsp: 'Google LLC',
   connectionDomain: 'google.com',
 };
@@ -43,7 +43,7 @@ export const REQUEST_IPV6: ReqOutput = {
   regionCode: '14',
   city: 'Warsaw',
   connectionAsn: 36_236,
-  connectionOrg: 'NetActuate Inc',
+  connectionOrg: 'NetActuate, Inc',
   connectionIsp: 'NetActuate, Inc',
   connectionDomain: 'netactuate.com',
 };
