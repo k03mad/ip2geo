@@ -11,7 +11,7 @@ export const REQUEST_IPV4: ReqOutput = {
   regionCode: 'CA',
   city: 'San Jose',
   connectionAsn: 15_169,
-  connectionOrg: 'Level 3',
+  connectionOrg: 'Google LLC',
   connectionIsp: 'Google LLC',
   connectionDomain: 'google.com',
 };
